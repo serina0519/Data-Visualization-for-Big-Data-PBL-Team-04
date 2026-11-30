@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "이 저장소를 사용하면 아래 논문을 인용해 주십시오. If you use this repository, please cite the paper below."
+title: "Comparing Update Strategies for Novel-Expression Detection in Jailbreak Prompt Detectors (code and results)"
+type: software
+authors:
+  - family-names: "Kim"
+    given-names: "Sein"
+    affiliation: "Duksung Women's University"
+  - family-names: "Lee"
+    given-names: "Jiyeon"
+    affiliation: "Duksung Women's University"
+  - family-names: "Moon"
+    given-names: "Jihoon"
+    affiliation: "Duksung Women's University"
+repository-code: "https://github.com/serina0519/Data-Visualization-for-Big-Data-PBL-Team-04"
+license: MIT
+keywords:
+  - jailbreak detection
+  - concept drift
+  - active learning
+  - temporal evaluation
+preferred-citation:
+  type: conference-paper
+  title: "탈옥 프롬프트 탐지 모델의 신규 표현 탐지 성능에 대한 갱신 방식 비교"
+  authors:
+    - family-names: "Kim"
+      given-names: "Sein"
+      affiliation: "Duksung Women's University"
+    - family-names: "Lee"
+      given-names: "Jiyeon"
+      affiliation: "Duksung Women's University"
+    - family-names: "Moon"
+      given-names: "Jihoon"
+      affiliation: "Duksung Women's University"
+  collection-title: "(사)ICT플랫폼학회 학술대회"
+  year: 2026   # TODO: 개최 연도·쪽수(start/end) 확인 후 수정
+references:
+  - type: conference-paper
+    title: "JailbreaksOverTime: Detecting Jailbreak Attacks Under Distribution Shift"
+    authors:
+      - family-names: "Piet"
+        given-names: "Julien"
+      - family-names: "Huang"
+        given-names: "Xiao"
+      - family-names: "Jacob"
+        given-names: "Dennis"
+      - family-names: "Chow"
+        given-names: "Annabella"
+      - family-names: "Alrashed"
+        given-names: "Maha"
+      - family-names: "Zhao"
+        given-names: "Geng"
+      - family-names: "Hu"
+        given-names: "Zhanhao"
+      - family-names: "Sitawarin"
+        given-names: "Chawin"
+      - family-names: "Alomair"
+        given-names: "Basel"
+      - family-names: "Wagner"
+        given-names: "David"
+    collection-title: "Proceedings of the 18th ACM Workshop on Artificial Intelligence and Security (AISec)"
+    year: 2025
+    url: "https://arxiv.org/abs/2504.19440"

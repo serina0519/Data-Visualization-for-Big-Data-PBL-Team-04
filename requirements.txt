@@ -1,0 +1,9 @@
+# 연구 코드 실행에 필요한 패키지 / Runtime dependencies
+# 검증한 정확한 버전은 requirements-lock.txt 를 보십시오.
+numpy>=1.24
+pandas>=1.5
+scipy>=1.10          # models.py 의 L-BFGS-B 최적화
+scikit-learn>=1.1
+matplotlib>=3.6
+joblib>=1.2
+pytest>=7            # code/tests 실행용

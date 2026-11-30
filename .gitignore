@@ -1,0 +1,29 @@
+# ── 원본 데이터: 라이선스·용량·유해 콘텐츠 때문에 올리지 않음 (data/download_data.py 로 받기)
+data/raw/
+*.zip
+
+# ── main.py 가 다시 만드는 대용량 중간 결과
+results/*/predictions/
+results/*/acquisition/
+results/*/qc/embeddings.npy
+results/*/qc/*.joblib
+
+# ── Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ── 운영체제·편집기 부산물
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ── 비밀 정보 (절대 올리지 않기)
+.env
+*.key

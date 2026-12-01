@@ -1,3 +1,0 @@
-비교,metric,diff,ci_low,ci_high,p,p_holm
-C2 - C1,recall_new_template,0.0471,0.0172,0.0841,0.0005,0.001
-C2 - A1,recall_new_template,0.0356,0.0036,0.0728,0.029,0.029
